@@ -30,5 +30,6 @@
 ## Git
 
 - `main` を直接編集しない。`feature/作業名` のブランチで作業し、Pull Request で `main` に入れる。
+- このリポジトリはチームが運営のテンプレートをフォークしたもの。Pull Request は **チームのリポジトリ** の `main` に向けて作り、フォーク元（`HIBIKI5201/SinfoniaGameJam_Unity`）には作らない。`gh pr create` では `--repo` にチームのリポジトリを指定する。
 - Pull Request は [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) に沿って書く。
 - コミット・push・Pull Request の作成は、ユーザーに頼まれたときだけ行う。
