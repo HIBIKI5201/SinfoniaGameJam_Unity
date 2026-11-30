@@ -1,0 +1,28 @@
+name: タスク
+description: やることを記録する
+title: "[TODO] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 概要
+      description: 何を、どうしたいか。1〜2文で。
+    validations:
+      required: true
+  - type: textarea
+    id: todo
+    attributes:
+      label: やること
+      description: 1つ1つが「終わった」と判定できる大きさで。
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: どうなったら終わりか。例「Play モードで敵が画面外に出たら消える」
+    validations:
+      required: true

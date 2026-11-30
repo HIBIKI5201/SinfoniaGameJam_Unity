@@ -1,0 +1,28 @@
+# シェルスクリプトは bash が CRLF を読めないため、どの OS でチェックアウトしても LF にする。
+*.sh text eol=lf
+*.command text eol=lf
+
+# バッチファイルは CRLF でないと cmd が正しく読めないことがある。
+*.bat text eol=crlf
+
+# Unity の YAML アセットはマージ時に壊れやすいので、行末の自動変換だけを行い、差分はテキストとして扱う。
+*.unity text
+*.prefab text
+*.asset text
+*.mat text
+*.anim text
+*.controller text
+*.meta text
+
+# バイナリは改行を変換しない。
+*.png binary
+*.jpg binary
+*.psd binary
+*.fbx binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.otf binary
+*.exe binary
+*.dll binary
