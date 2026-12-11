@@ -12,8 +12,9 @@
 ## 開発環境
 
 - Unity 6000.3.28f1 / URP / Input System / Windows（exe）ビルド。
+- Symphony Framework は導入・初期設定済み（`Assets/Resources/SymphonyFramework/` と `Assets/Settings/AudioMixer.mixer`）。`Assets/Scripts/SymphonyFramework/` の自動生成 Enum は手で編集しない。
 - 入力は Input System を使う。旧 Input Manager（`UnityEngine.Input`）は使わない。
-- パッケージは Unity Registry のものだけを追加する。Git URL・OpenUPM・NuGet のライブラリは入れない。
+- 追加パッケージは Unity Registry のものだけを入れる。テンプレート導入済みの Symphony Framework 以外に、Git URL・OpenUPM・NuGet のライブラリは入れない。
 - Unity の操作は Unity CLI（`unity`）と、プロジェクトに入っている `com.unity.pipeline` で行う。
   - 起動：`unity open .` → `unity status --until-ready`
   - コンパイル確認：`unity recompile`

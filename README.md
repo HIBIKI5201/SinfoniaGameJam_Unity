@@ -53,8 +53,9 @@
 - 期間限定クーポンなどで一時的に無料になっているアセットは使えません。
 - Unity Registry のパッケージは自由に追加して構いません。テンプレートには最初から次のものが入っています。
   - Universal RP・Input System・Cinemachine（カメラの追従・揺れ）・Timeline
+  - Symphony Framework（導入・初期設定済み。公式ドキュメント：[Symphony Framework Documentation](https://hibiki5201.github.io/SymphonyFramework/)）
   - Unity Pipeline（AI エージェントが Unity を操作するためのパッケージ。下の「AI エージェント」を参照）
-- Git URL や OpenUPM、NuGet から入れるライブラリは、セットアップでつまずきやすいので使わないでください。
+- テンプレートに導入済みの Symphony Framework 以外に、Git URL や OpenUPM、NuGet から入れるライブラリは、セットアップでつまずきやすいので追加しないでください。
 - 画像・音・モデルを自分たちで作るのは自由です。
 
 ### AI エージェント
@@ -119,10 +120,13 @@
 Assets/
 ├─ Arts/        画像・モデル・マテリアル・エフェクト
 ├─ Audio/       BGM・SE
+├─ Resources/
+│  └─ SymphonyFramework/  Symphony Framework の設定アセット（初期設定済み）
 ├─ Scenes/      シーン
 ├─ Scripts/     C# スクリプト
+│  └─ SymphonyFramework/  自動生成された Enum（手動で編集しないでください）
 ├─ Prefabs/     プレハブ
-├─ Settings/    URP などの設定（テンプレートに入っています）
+├─ Settings/    URP や AudioMixer などの設定（テンプレートに入っています）
 └─ ThirdParty/  Asset Store から入れたアセット
 ```
 
